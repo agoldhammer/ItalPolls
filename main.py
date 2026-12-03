@@ -87,6 +87,11 @@ SCENARIO_NOTES = {
         "Ixè-1 con Schlein leader del centrosinistra (CSX, la coalizione di PD e M5S), "
         "Ixè-2 con Conte leader"
     ),
+    frozenset({"Noto-7", "Noto-8"}): (
+        "Noto-7 / Noto-8: due scenari dello stesso sondaggio Noto (26/11/2026) · "
+        "Noto-7 con Schlein leader del centrosinistra (CSX, la coalizione di PD e M5S), "
+        "Noto-8 con Conte leader"
+    ),
 }
 
 INK = "#33302e"
