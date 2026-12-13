@@ -92,6 +92,11 @@ SCENARIO_NOTES = {
         "Noto-7 con Schlein leader del centrosinistra (CSX, la coalizione di PD e M5S), "
         "Noto-8 con Conte leader"
     ),
+    frozenset({"Piepoli-3", "Piepoli-4"}): (
+        "Piepoli-3 / Piepoli-4: due sondaggi Piepoli distinti con lo stesso periodo di rilevazione "
+        "(30/11/2026) e lo stesso campione (n=513), non due scenari dello stesso sondaggio · "
+        "Piepoli-3 pubblicato per Agorà (Rai Tre), Piepoli-4 pubblicato per Rai News 24 (11/12/2026)"
+    ),
 }
 
 INK = "#33302e"
